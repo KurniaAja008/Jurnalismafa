@@ -1,0 +1,6 @@
+{
+  "name": "The Scholastic Post",
+  "description": "A beautiful and comprehensive school news portal. Submit stories, manage subscribers, view analytics, and read articles with interactive comments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
